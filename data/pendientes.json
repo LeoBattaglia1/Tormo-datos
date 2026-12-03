@@ -14,13 +14,6 @@
     "pagoRealizado": 0
   },
   {
-    "id": "p-1764700002003",
-    "cliente": "Diego Luna",
-    "fecha": "2026-12-02",
-    "precioTrabajo": 95000,
-    "pagoRealizado": 45000
-  },
-  {
     "id": "p-1796263455071",
     "cliente": "roberto mouzo",
     "fecha": "2026-12-02",
