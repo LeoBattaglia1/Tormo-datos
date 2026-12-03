@@ -19,5 +19,12 @@
     "fecha": "2026-12-02",
     "precioTrabajo": 10000,
     "pagoRealizado": 8000
+  },
+  {
+    "id": "p-1796270169143",
+    "cliente": "Ramiro",
+    "fecha": "2026-12-03",
+    "precioTrabajo": 10000,
+    "pagoRealizado": 3000
   }
 ]
