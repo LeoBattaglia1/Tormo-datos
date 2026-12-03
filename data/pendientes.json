@@ -1,9 +1,23 @@
 [
   {
-    "id": "p-1795562308527",
-    "cliente": "leandro",
+    "id": "p-1764700002001",
+    "cliente": "Roberto Mouzo",
     "fecha": "2026-11-24",
-    "precioTrabajo": 12300,
-    "pagoRealizado": 12100
+    "precioTrabajo": 150000,
+    "pagoRealizado": 120000
+  },
+  {
+    "id": "p-1764700002002",
+    "cliente": "Fiambrería Central",
+    "fecha": "2026-12-01",
+    "precioTrabajo": 220000,
+    "pagoRealizado": 0
+  },
+  {
+    "id": "p-1764700002003",
+    "cliente": "Diego Luna",
+    "fecha": "2026-12-02",
+    "precioTrabajo": 95000,
+    "pagoRealizado": 45000
   }
 ]
