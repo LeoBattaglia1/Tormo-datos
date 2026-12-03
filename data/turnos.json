@@ -1,11 +1,5 @@
 [
   {
-    "id": "t-1764700001001",
-    "cliente": "Carlos Pereyra",
-    "fecha": "2026-12-02",
-    "direccion": "San Martín 450"
-  },
-  {
     "id": "t-1764700001002",
     "cliente": "Heladería El Polo",
     "fecha": "2026-12-04",
