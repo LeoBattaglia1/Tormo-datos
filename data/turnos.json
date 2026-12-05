@@ -35,5 +35,12 @@
     "fecha": "2026-12-07",
     "hora": "12:33",
     "direccion": "Colon 1067"
+  },
+  {
+    "id": "t-1796485412944",
+    "cliente": "Lautaro gerazi",
+    "fecha": "2026-12-08",
+    "hora": "",
+    "direccion": "Bouzzon"
   }
 ]
