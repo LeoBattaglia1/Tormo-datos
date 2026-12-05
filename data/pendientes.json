@@ -1,3 +1,9 @@
 [
-
+  {
+    "id": "p-1796483517103",
+    "cliente": "roberto mouzo",
+    "fecha": "2026-12-05",
+    "precioTrabajo": 14000,
+    "pagoRealizado": 13000
+  }
 ]
