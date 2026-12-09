@@ -33,5 +33,12 @@
     "fecha": "2026-12-08",
     "precioTrabajo": 280000,
     "pagoRealizado": 0
+  },
+  {
+    "id": "p-1796777418935",
+    "cliente": "Sorverville",
+    "fecha": "2026-12-08",
+    "precioTrabajo": 30000,
+    "pagoRealizado": 0
   }
 ]
