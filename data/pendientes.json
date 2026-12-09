@@ -1,3 +1,9 @@
 [
-
+  {
+    "id": "p-1796777247266",
+    "cliente": "Paula Morel",
+    "fecha": "2026-12-08",
+    "precioTrabajo": 200000,
+    "pagoRealizado": 0
+  }
 ]
