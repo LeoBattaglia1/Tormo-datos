@@ -5,5 +5,12 @@
     "fecha": "2026-12-08",
     "precioTrabajo": 200000,
     "pagoRealizado": 0
+  },
+  {
+    "id": "p-1796777278647",
+    "cliente": "Estefania zetola",
+    "fecha": "2026-12-08",
+    "precioTrabajo": 80000,
+    "pagoRealizado": 0
   }
 ]
