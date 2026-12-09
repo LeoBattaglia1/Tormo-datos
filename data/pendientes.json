@@ -26,5 +26,12 @@
     "fecha": "2026-12-08",
     "precioTrabajo": 120000,
     "pagoRealizado": 0
+  },
+  {
+    "id": "p-1796777386215",
+    "cliente": "Laura Berra 365",
+    "fecha": "2026-12-08",
+    "precioTrabajo": 280000,
+    "pagoRealizado": 0
   }
 ]
