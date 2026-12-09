@@ -19,5 +19,12 @@
     "fecha": "2026-12-08",
     "precioTrabajo": 380000,
     "pagoRealizado": 0
+  },
+  {
+    "id": "p-1796777315762",
+    "cliente": "Sandra asta",
+    "fecha": "2026-12-08",
+    "precioTrabajo": 120000,
+    "pagoRealizado": 0
   }
 ]
