@@ -12,5 +12,12 @@
     "fecha": "2026-12-08",
     "precioTrabajo": 80000,
     "pagoRealizado": 0
+  },
+  {
+    "id": "p-1796777295527",
+    "cliente": "Ceischini Carlos",
+    "fecha": "2026-12-08",
+    "precioTrabajo": 380000,
+    "pagoRealizado": 0
   }
 ]
