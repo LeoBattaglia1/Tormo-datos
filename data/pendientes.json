@@ -40,5 +40,12 @@
     "fecha": "2026-12-08",
     "precioTrabajo": 30000,
     "pagoRealizado": 0
+  },
+  {
+    "id": "p-1796777437552",
+    "cliente": "Curi Quiroga",
+    "fecha": "2026-12-08",
+    "precioTrabajo": 300000,
+    "pagoRealizado": 0
   }
 ]
