@@ -12,5 +12,12 @@
     "fecha": "2026-12-17",
     "hora": "12:00",
     "direccion": "Colon 1067"
+  },
+  {
+    "id": "t-1797468915385",
+    "cliente": "Calleri",
+    "fecha": "2026-12-17",
+    "hora": "",
+    "direccion": ""
   }
 ]
