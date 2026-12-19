@@ -54,12 +54,5 @@
     "fecha": "2026-12-18",
     "precioTrabajo": 130000,
     "pagoRealizado": 0
-  },
-  {
-    "id": "p-1797612674132",
-    "cliente": "Chipi navarro",
-    "fecha": "2026-12-18",
-    "precioTrabajo": 1900000,
-    "pagoRealizado": 0
   }
 ]
