@@ -42,13 +42,6 @@
     "pagoRealizado": 0
   },
   {
-    "id": "p-1797335232796",
-    "cliente": "Gualdieri",
-    "fecha": "2026-12-15",
-    "precioTrabajo": 380000,
-    "pagoRealizado": 280000
-  },
-  {
     "id": "p-1797608266236",
     "cliente": "Laura berra",
     "fecha": "2026-12-18",
