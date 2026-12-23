@@ -61,5 +61,12 @@
     "fecha": "2026-12-23",
     "precioTrabajo": 1040000,
     "pagoRealizado": 500000
+  },
+  {
+    "id": "p-1798063131175",
+    "cliente": "Etcvetria Pablo",
+    "fecha": "2026-12-23",
+    "precioTrabajo": 330000,
+    "pagoRealizado": 200000
   }
 ]
