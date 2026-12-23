@@ -68,5 +68,12 @@
     "fecha": "2026-12-23",
     "precioTrabajo": 330000,
     "pagoRealizado": 200000
+  },
+  {
+    "id": "p-1798063158185",
+    "cliente": "Hospital municipal ( hogar de ancianos )",
+    "fecha": "2026-12-23",
+    "precioTrabajo": 280000,
+    "pagoRealizado": 0
   }
 ]
