@@ -28,13 +28,6 @@
     "pagoRealizado": 0
   },
   {
-    "id": "p-1796920543955",
-    "cliente": "Graciela antonieti",
-    "fecha": "2026-12-10",
-    "precioTrabajo": 380000,
-    "pagoRealizado": 200000
-  },
-  {
     "id": "p-1797016065834",
     "cliente": "Ana Clara iriarte",
     "fecha": "2026-12-11",
