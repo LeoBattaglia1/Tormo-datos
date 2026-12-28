@@ -75,5 +75,12 @@
     "fecha": "2026-12-26",
     "precioTrabajo": 350000,
     "pagoRealizado": 0
+  },
+  {
+    "id": "p-1798497253643",
+    "cliente": "Matias Iribarren",
+    "fecha": "2026-12-28",
+    "precioTrabajo": 480000,
+    "pagoRealizado": 0
   }
 ]
