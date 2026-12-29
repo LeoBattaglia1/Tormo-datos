@@ -68,5 +68,12 @@
     "fecha": "2026-12-28",
     "precioTrabajo": 480000,
     "pagoRealizado": 0
+  },
+  {
+    "id": "p-1798583888792",
+    "cliente": "Anabela caceres",
+    "fecha": "2026-12-29",
+    "precioTrabajo": 380000,
+    "pagoRealizado": 0
   }
 ]
