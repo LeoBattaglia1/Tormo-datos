@@ -28,13 +28,6 @@
     "pagoRealizado": 0
   },
   {
-    "id": "p-1797690102018",
-    "cliente": "Chipi",
-    "fecha": "2026-12-19",
-    "precioTrabajo": 1700000,
-    "pagoRealizado": 1400000
-  },
-  {
     "id": "p-1798021892071",
     "cliente": "Osvaldo",
     "fecha": "2026-12-23",
